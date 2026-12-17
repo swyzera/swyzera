@@ -50,6 +50,8 @@ Coletivo de desenvolvimento em construção com foco em **open source**, **respo
   ~~^~^~~^~^~~^~^~~^~^~~^~^~~
     O CORSO TECH · @swyzera
 
+```
+
 ---
 
 ✨ **Projetos Pessoais**
