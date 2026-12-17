@@ -18,20 +18,18 @@ Meu nome é **`atylla swyanne`**. Sou tradutora audiovisual de profissão, desen
 
 ---
 
-### 💻 O que estou estudando
+### 💻 Tecnologias e linguagens
 
-**Sistemas & Baixo Nível**
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Assembly-161b22?style=flat-square&logo=assemblyscript&logoColor=c977b3" alt="Assembly" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,php,wordpress,mysql" alt="Tecnologias e linguagens" />
 </p>
 
-**Desenvolvimento Web**
+<sub>Também estudando <b>Assembly</b> e utilizando <b>MariaDB</b> no dia a dia.</sub>
+
+### 🛠️ Ferramentas e servidores
+
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,git,github,vscode" alt="Ferramentas e servidores" />
 </p>
 
 ---
@@ -40,7 +38,7 @@ Meu nome é **`atylla swyanne`**. Sou tradutora audiovisual de profissão, desen
 
 Coletivo de desenvolvimento em construção com foco em **open source**, **responsabilidade ética** e, óbvio, **liberdade**.
 
-![O Corso Tech](./assets/o-corso-tech.png)
+<p align="center"><img src="./assets/o-corso-tech.png" alt="O Corso Tech" width="100%" /></p>
 
 ```text
           |    |    |
@@ -51,3 +49,22 @@ Coletivo de desenvolvimento em construção com foco em **open source**, **respo
 ----\                   /---------
   ~~^~^~~^~^~~^~^~~^~^~~^~^~~
     O CORSO TECH · @swyzera
+
+---
+
+✨ **Projetos Pessoais**
+㊙ SuiTraduz - Blog sobre tradução.
+
+📀 Ouvi na Rádio - Podcast em fase de ideação.
+
+🩰 Ballet de Quinta - Galeria de ballet.
+
+🎓 **Trajetória Acadêmica**
+📚 Análise e Desenvolvimento de Sistemas - IFSP
+
+⚖️ Direito - USF
+
+📰 Comunicação Social - FAAT
+
+
+*é tudo nosso!*
