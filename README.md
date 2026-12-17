@@ -41,8 +41,6 @@ Meu nome é **`atylla swyanne`**. Sou tradutora audiovisual de profissão, desen
 
 Coletivo de desenvolvimento em construção com foco em **open source**, **responsabilidade ética** e, óbvio, **liberdade**.
 
-<p align="center"><img src="./assets/o-corso-tech.png" alt="O Corso Tech" width="100%" /></p>
-
 ```text
           |    |    |
          )_)  )_)  )_)
