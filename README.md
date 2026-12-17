@@ -24,7 +24,10 @@ Meu nome é **`atylla swyanne`**. Sou tradutora audiovisual de profissão, desen
   <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,php,wordpress,mysql" alt="Tecnologias e linguagens" />
 </p>
 
-<sub>Também estudando <b>Assembly</b> e utilizando <b>MariaDB</b> no dia a dia.</sub>
+<p>
+  <img src="https://img.shields.io/badge/Assembly-161b22?style=flat-square&logo=assemblyscript&logoColor=c977b3" alt="Assembly" />
+  <img src="https://img.shields.io/badge/MariaDB-161b22?style=flat-square&logo=mariadb&logoColor=c977b3" alt="MariaDB" />
+</p>
 
 ### 🛠️ Ferramentas e servidores
 
@@ -54,14 +57,14 @@ Coletivo de desenvolvimento em construção com foco em **open source**, **respo
 
 ---
 
-✨ **Projetos Pessoais**
+### ✨ **Projetos Pessoais**
 ㊙ SuiTraduz - Blog sobre tradução.
 
 📀 Ouvi na Rádio - Podcast em fase de ideação.
 
 🩰 Ballet de Quinta - Galeria de ballet.
 
-🎓 **Trajetória Acadêmica**
+### 🎓 **Trajetória Acadêmica**
 📚 Análise e Desenvolvimento de Sistemas - IFSP
 
 ⚖️ Direito - USF
