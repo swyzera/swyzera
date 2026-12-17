@@ -73,3 +73,14 @@ Coletivo de desenvolvimento em construção com foco em **open source**, **respo
 
 
 *é tudo nosso!*
+
+---
+
+<div align="center">
+  <a href="https://github.com/swyzera/comunif">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=swyzera&repo=comunif&bg_color=161b22&title_color=c977b3&icon_color=c977b3&text_color=c9d1d9&border_color=30363d" alt="ComunIF" />
+  </a>
+  <a href="https://github.com/swyzera/coding_game">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=swyzera&repo=coding_game&bg_color=161b22&title_color=c977b3&icon_color=c977b3&text_color=c9d1d9&border_color=30363d" alt="Coding Game" />
+  </a>
+</div>
