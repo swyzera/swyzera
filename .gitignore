@@ -1,0 +1,31 @@
+# Dependências e pacotes (JavaScript/Node)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente e segredos (MUITO importante)
+.env
+.env.local
+.env.*
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurações locais do VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Arquivos compactados e temporários
+*.zip
+*.rar
+*.log
+*.tmp
+
+# Builds e saídas compiladas (C, web, etc.)
+dist/
+build/
+*.exe
+*.o
+*.out
