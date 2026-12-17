@@ -1,6 +1,6 @@
 <div align="center">
 
-# [🏴‍☠️ a.swyzera_](https://swyzera.github.io)
+# 🏴‍☠️ [a.swyzera_](https://swyzera.github.io)
 
 `ENTUSIASTA DE TUDO`
 
