@@ -2,6 +2,8 @@
 
 # 🏴‍☠️ [a.swyzera_](https://swyzera.github.io)
 
+<p align="center"><img src="./assets/o-corso-tech.png" alt="O Corso Tech" width="100%" /></p>
+
 `ENTUSIASTA DE TUDO`
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-swyzera.github.io-c977b3?style=flat-square&logo=github&logoColor=white&labelColor=161b22)](https://swyzera.github.io)
@@ -70,9 +72,9 @@ Coletivo de desenvolvimento em construção com foco em **open source**, **respo
 📰 Comunicação Social - FAAT
 
 
-*é tudo nosso!*
-
 ---
+
+### 💡 **Projetos IFSP**
 
 <div align="center">
   <a href="https://github.com/swyzera/comunif">
@@ -82,3 +84,7 @@ Coletivo de desenvolvimento em construção com foco em **open source**, **respo
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=swyzera&repo=coding_game&bg_color=161b22&title_color=c977b3&icon_color=c977b3&text_color=c9d1d9&border_color=30363d" alt="Coding Game" />
   </a>
 </div>
+
+---
+
+*é tudo nosso!*
